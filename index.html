@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taiwan Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        .site-header {
+            background-color: rgba(248, 14, 14, 0.842);
+            color: white;
+            display: flex;
+            align-items: center;
+            padding: 15px;
+        }
+
+        .nav {
+            display: flex;
+            gap: 15px;
+            margin-left: auto;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: white;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin-bottom: 50px;
+            background-image: linear-gradient(
+                rgba(0, 0, 0, 0.4),
+                rgba(0, 0, 0, 0.4)
+            ), url(夜市.jpg);
+            background-position: center;
+            background-size: cover;
+            opacity: 0;
+            animation: fadeIn 6s ease forwards;
+        }
+        @keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(1.05);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+        .hero-content {
+            text-align: center;
+        }
+
+        .hero-title {
+            color: white;
+            font-size: 64px;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-text {
+            color: white;
+            font-size: 18px;
+        }
+
+        .sentence {
+            margin: 15px;
+            text-align: center;
+        }
+
+        .card-box {
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+            padding: 40px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 240px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+            margin: 20px;
+        }
+
+        .card-img {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 10px;
+        }
+
+        .card-text {
+            font-size: 12px;
+        }
+
+        .card-top {
+            text-align: center;
+        }
+
+        footer {
+            background-color: rgba(248, 14, 14, 0.842);
+            text-align: center;
+            padding: 15px;
+        }
+
+        a{
+            color: rgba(248, 14, 14, 0.9);
+        }
+        .URL {
+            text-align: center;
+            margin: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <h2>my favorite 台湾</h2>
+
+        <nav class="nav">
+            <a class="nav-link" href="">Top</a>
+            <a class="nav-link" href="">Spots</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Taiwan is my favorite</h1>
+            <p class="hero-text">
+                There are many kinds of traditional delicious food
+            </p>
+        </div>
+    </section>
+
+    <section class="sentence">
+        <h2>おすすめフード３選</h2>
+        <p>
+            台湾には夜市が５００か所以上あり毎日地元の人や観光客で賑わっています。<br>
+            多くの人に愛される日本でも人気な食べ物を紹介します。
+        </p>
+    </section>
+
+    <div class="card-box">
+
+        <article class="card">
+            <img class="card-img" src="豆花.jpg" alt="">
+            <div class="card-content">
+                <h2 class="card-top">
+                    豆花 <br>（トウファ）
+                </h2>
+                <p class="card-text">
+                    台湾の豆花は、豆乳を固めた伝統スイーツで、ヘルシーで優しい甘さが特徴です。
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img class="card-img" src="胡椒餅.jpg" alt="">
+            <div class="card-content">
+                <h2 class="card-top">
+                    胡椒餅 <br>（フージャオビン）
+                </h2>
+                <p class="card-text">
+                    スパイス香る豚肉を包んで焼いた、外カリ中ジューシーな夜市グルメです。
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img class="card-img" src="ルーローハン.jpg" alt="">
+            <div class="card-content">
+                <h2 class="card-top">
+                    魯肉飯 <br>（ルーローハン）
+                </h2>
+                <p class="card-text">
+                    甘辛く煮込んだ豚肉をご飯にかけた、台湾の代表的な屋台飯です。
+                </p>
+            </div>
+        </article>
+
+    </div>
+
+    <section class="URL">
+        <h2>もっと台湾グルメが気になる方はこちらから！</h2>
+        <a href="https://4travel.jp/magazine/gourmet/00073">
+            台湾の人気グルメまとめサイト
+        </a>
+        <p>
+            参照：トラベルマガジン - 思わず旅に出たくなる！旅ガイドまとめ
+        </p>
+    </section>
+
+    <footer>
+        <p>Copyright 2026.All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
