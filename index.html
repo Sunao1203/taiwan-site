@@ -1,60 +1,65 @@
+```html
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Taiwan Page</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taiwan Page</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        body {
-            font-family: "Helvetica Neue", Arial, sans-serif;
-            line-height: 1.6;
-        }
+body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    padding-top: 10px;
+}
 
-        .site-header {
-            background-color: rgba(248, 14, 14, 0.842);
-            color: white;
-            display: flex;
-            align-items: center;
-            padding: 15px;
-        }
+/* ===== ヘッダー ===== */
+.site-header {
+    background-color: rgba(248, 14, 14, 0.9);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+}
 
-        .nav {
-            display: flex;
-            gap: 15px;
-            margin-left: auto;
-        }
+.nav {
+    display: flex;
+    gap: 15px;
+    margin-left: auto;
+}
 
-        .nav-link {
-            text-decoration: none;
-            color: white;
-        }
+.nav-link {
+    text-decoration: none;
+    color: white;
+}
 
-        .hero {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
-            margin-bottom: 50px;
-            background-image: linear-gradient(
-                rgba(0, 0, 0, 0.4),
-                rgba(0, 0, 0, 0.4)
-            ), url(夜市.jpg);
-            background-position: center;
-            background-size: cover;
-            opacity: 0;
-            animation: fadeIn 6s ease forwards;
-        }
-        @keyframes fadeIn {
+/* ===== ヒーロー ===== */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin-bottom: 50px;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.4),
+        rgba(0, 0, 0, 0.4)
+    ), url(夜市.jpg);
+    background-position: center;
+    background-size: cover;
+    opacity: 0;
+    animation: fadeIn 6s ease forwards;
+}
+
+@keyframes fadeIn {
     from {
         opacity: 0;
-        transform: scale(1.05);
+        transform: scale(1.1);
     }
     to {
         opacity: 1;
@@ -62,142 +67,188 @@
     }
 }
 
-        .hero-content {
-            text-align: center;
-        }
+/* ===== ヒーロー文字 ===== */
+.hero-content {
+    text-align: center;
+}
 
-        .hero-title {
-            color: white;
-            font-size: 64px;
-            margin-bottom: 20px;
-            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
-        }
+.hero-title {
+    color: white;
+    font-size: 64px;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
 
-        .hero-text {
-            color: white;
-            font-size: 18px;
-        }
+.hero-text {
+    color: white;
+    font-size: 18px;
+}
 
-        .sentence {
-            margin: 15px;
-            text-align: center;
-        }
+/* ===== セクション ===== */
+.sentence {
+    margin: 20px;
+    text-align: center;
+}
 
-        .card-box {
-            display: flex;
-            gap: 40px;
-            justify-content: center;
-            padding: 40px;
-            flex-wrap: wrap;
-        }
+/* ===== カード ===== */
+.card-box {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    padding: 40px;
+    flex-wrap: wrap;
+}
 
-        .card {
-            width: 240px;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
-            margin: 20px;
-        }
+.card {
+    width: 240px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+    margin: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
 
-        .card-img {
-            height: 200px;
-            width: 100%;
-            object-fit: cover;
-        }
+.card:hover {
+    transform: translateY(-8px);
+}
 
-        .card-content {
-            padding: 10px;
-        }
+.card-img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
 
-        .card-text {
-            font-size: 12px;
-        }
+.card-content {
+    padding: 10px;
+}
 
-        .card-top {
-            text-align: center;
-        }
+.card-top {
+    text-align: center;
+}
 
-        footer {
-            background-color: rgba(248, 14, 14, 0.842);
-            text-align: center;
-            padding: 15px;
-        }
+.card-text {
+    font-size: 12px;
+}
 
-    
-        
-    </style>
+/* ===== フッター ===== */
+footer {
+    background-color: rgba(248, 14, 14, 0.9);
+    text-align: center;
+    padding: 15px;
+    color: white;
+}
+
+/* ===== スマホ対応 ===== */
+@media (max-width: 768px) {
+
+    .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .hero {
+        height: 70vh;
+        margin-bottom: 20px;
+    }
+
+    .hero-title {
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    .hero-text {
+        font-size: 14px;
+    }
+
+    .card-box {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .sentence {
+        margin-top: 30px;
+        padding: 10px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header class="site-header">
-        <h2>my favorite 台湾</h2>
+<header class="site-header">
+    <h2>my favorite 台湾</h2>
+    <nav class="nav">
+        <a class="nav-link" href="#">Top</a>
+        <a class="nav-link" href="#">Spots</a>
+    </nav>
+</header>
 
-        <nav class="nav">
-            <a class="nav-link" href="">Top</a>
-            <a class="nav-link" href="">Spots</a>
-        </nav>
-    </header>
+<section class="hero">
+    <div class="hero-content">
+        <h1 class="hero-title">Taiwan is my favorite</h1>
+        <p class="hero-text">
+            There are many kinds of traditional delicious food
+        </p>
+    </div>
+</section>
 
-    <section class="hero">
-        <div class="hero-content">
-            <h1 class="hero-title">Taiwan is my favorite</h1>
-            <p class="hero-text">
-                There are many kinds of traditional delicious food
+<section class="sentence">
+    <h2>おすすめフード３選</h2>
+    <p>
+        台湾には夜市が５００か所以上あり毎日地元の人や観光客で賑わっています。<br>
+        多くの人に愛される日本でも人気な食べ物を紹介します。
+    </p>
+</section>
+
+<div class="card-box">
+
+    <article class="card">
+        <img class="card-img" src="豆花.jpg">
+        <div class="card-content">
+            <h2 class="card-top">豆花（トウファ）</h2>
+            <p class="card-text">
+                台湾の伝統スイーツ。ヘルシーで優しい甘さが特徴です。
             </p>
         </div>
-    </section>
+    </article>
 
-    <section class="sentence">
-        <h2>おすすめフード３選</h2>
-        <p>
-            台湾には夜市が５００か所以上あり毎日地元の人や観光客で賑わっています。<br>
-            多くの人に愛される日本でも人気な食べ物を紹介します。
-        </p>
-    </section>
+    <article class="card">
+        <img class="card-img" src="ダージーパイ.jpg">
+        <div class="card-content">
+            <h2 class="card-top">大鶏排（ダージーパイ）</h2>
+            <p class="card-text">
+                巨大サイズの鶏唐揚げ。スパイシーで食べ応え抜群。
+            </p>
+        </div>
+    </article>
 
-    <div class="card-box">
+    <article class="card">
+        <img class="card-img" src="ルーローハン.jpg">
+        <div class="card-content">
+            <h2 class="card-top">魯肉飯（ルーローハン）</h2>
+            <p class="card-text">
+                甘辛い豚肉をご飯にかけた台湾定番グルメ。
+            </p>
+        </div>
+    </article>
 
-        <article class="card">
-            <img class="card-img" src="豆花.jpg" alt="">
-            <div class="card-content">
-                <h2 class="card-top">
-                    豆花 <br>（トウファ）
-                </h2>
-                <p class="card-text">
-                    台湾の豆花は、豆乳を固めた伝統スイーツで、ヘルシーで優しい甘さが特徴です。
-                </p>
-            </div>
-        </article>
+</div>
 
-        <article class="card">
-            <img class="card-img" src="ダージーパイ.jpg" alt="">
-            <div class="card-content">
-                <h2 class="card-top">
-                     大鶏排<br>（ダージーパイ）
-                </h2>
-                <p class="card-text">
-                    台湾発祥の巨大サイズの鶏唐揚げで、顔が隠れるほどの大きさとスパイシーな風味が特徴です。
-                </p>
-            </div>
-        </article>
-
-        <article class="card">
-            <img class="card-img" src="ルーローハン.jpg" alt="">
-            <div class="card-content">
-                <h2 class="card-top">
-                    魯肉飯 <br>（ルーローハン）
-                </h2>
-                <p class="card-text">
-                    甘辛く煮込んだ豚肉をご飯にかけた、台湾の代表的な屋台飯です。
-                </p>
-            </div>
-        </article>
-
-    </div>
-
-   
-    <footer>
-        <p>Copyright 2026.All Rights Reserved.</p>
-    </footer>
+<footer>
+    <p>Copyright 2026 All Rights Reserved.</p>
+</footer>
 
 </body>
 </html>
+```
